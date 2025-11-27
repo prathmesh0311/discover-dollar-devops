@@ -13,7 +13,7 @@ RUN npm install
 # Copy all backend files
 COPY . .
 
-# Expose port (should match your backend server port)
+# Expose port 
 EXPOSE 3000
 
 # Start the backend server
